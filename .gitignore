@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+.pytest_cache/
+build_kb.py
+more_kb.py
+build_page.py
+ai.js
+campusmate.html
+shots/

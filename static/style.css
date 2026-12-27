@@ -1,0 +1,20 @@
+*{box-sizing:border-box;margin:0}
+body{font:16px/1.6 system-ui,"Segoe UI",Roboto,sans-serif;color:#eef1fb;min-height:100vh;background:radial-gradient(800px 420px at 0 0,#173a72 0,transparent 60%),radial-gradient(700px 400px at 100% 0,#4a1f66 0,transparent 55%),#0b0f1c}
+header,main{max-width:820px;margin:auto;padding:18px 20px}header{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.brand{font-size:1.2rem}.pill{border:1px solid #ffb45466;color:#ffc677;border-radius:99px;padding:3px 12px;font-size:.78rem}
+h1{font-size:clamp(2rem,5vw,3rem);line-height:1.12;letter-spacing:-.02em;margin:10px 0}h1 em{font-style:normal;color:#5fd6ff}
+.hero p,.small{color:#9aa6c6}.small{font-size:.8rem;margin:8px 0}a{color:#5fd6ff}
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:22px}
+.step{border:1px solid #27304d;background:#131a2e;border-radius:14px;padding:12px;font-size:.82rem;color:#9aa6c6}.step b{display:block;color:#eef1fb;font-size:.95rem}
+.step.now{border-color:#5fd6ff;box-shadow:0 0 0 3px #5fd6ff22}.step strong{display:block;color:#5fd6ff;margin-top:4px}
+.chat{display:flex;flex-direction:column;gap:12px;margin:18px 0}
+.msg{max-width:88%;padding:13px 16px;border-radius:16px;background:#151d33;border:1px solid #27304d;white-space:pre-wrap}
+.msg.me{align-self:flex-end;background:linear-gradient(120deg,#3563e9,#7a4fe0);border:0}.msg h3{font-size:.95rem;margin-bottom:4px}
+.msg .note{color:#ffc677;font-size:.8rem;margin-top:8px}.msg .src{font-size:.8rem;margin-top:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+button{font:inherit;cursor:pointer;border:1px solid #27304d;border-radius:99px;background:#131a2e;color:#eef1fb;padding:6px 14px}button:hover{border-color:#5fd6ff}
+form{display:flex;gap:10px}input{flex:1;min-width:0;font:inherit;padding:13px 16px;border-radius:14px;border:1px solid #27304d;background:#0f1526;color:#eef1fb}
+input:focus,button:focus-visible{outline:2px solid #5fd6ff}form button{background:#3563e9;border:0;border-radius:14px;padding:0 24px;font-weight:600}
+@media(max-width:640px){.timeline{grid-template-columns:1fr 1fr}.msg{max-width:100%}}
+.topics{margin-top:24px}.topics h2{font-size:1.05rem;margin-bottom:8px}details{border:1px solid #27304d;background:#131a2e;border-radius:12px;padding:10px 14px;margin-bottom:8px}summary{cursor:pointer;font-weight:600}details .chips{margin:10px 0 2px}.rel{margin:8px 6px 0 0;font-size:.8rem}
+.by{font-size:.85rem;color:#9aa6c6}

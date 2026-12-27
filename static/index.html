@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CampusMate · unofficial MMU student helper</title><link rel="stylesheet" href="/static/style.css"></head>
+<body>
+<header><b class="brand">✦ CampusMate</b><span class="by">Built by <a href="https://github.com/moustafa55-6" target="_blank" rel="noopener noreferrer">Mostafa Alshikh Ali</a></span><span class="pill">Unofficial student project · not by MMU</span></header>
+<main>
+ <section class="hero"><h1>Your MMU questions,<br><em>answered with sources.</em></h1>
+  <p>Exams, visa, course registration, library and more. Ask in English or <span lang="ar">بالعربي</span>.</p></section>
+ <section id="timeline" class="timeline" aria-label="Term dates"></section>
+ <p class="small">Term 2630 · <a id="cal-source" target="_blank" rel="noopener noreferrer">official academic calendar</a></p>
+ <p><button type="button" id="ics">📅 Add exam dates to my calendar</button> <span id="ics-note" class="small" role="status"></span></p>
+ <section id="chat" class="chat" aria-live="polite"></section>
+ <div id="chips" class="chips"></div>
+ <form id="form"><input id="q" maxlength="500" placeholder="Ask a question…  /  اسأل سؤالك" autocomplete="off" dir="auto" required><button>Ask</button></form>
+ <section id="topics" class="topics"></section>
+ <p class="small">Information checked <span id="checked"></span>. Always confirm important dates and fees with the university. This app does not save your questions. Never type passwords, ID numbers or bank details.</p>
+<p class="small">© 2026 Mostafa Alshikh Ali · Built by Mostafa Alshikh Ali</p>
+</main>
+<script src="/static/app.js"></script>
+</body></html>
