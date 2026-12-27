@@ -4,6 +4,8 @@
 
 Built by **Mostafa Alshikh Ali**, BCS (Hons) Artificial Intelligence student at MMU Melaka.
 
+**[Try the live demo →](https://campusmate-vuvl.onrender.com/)** (free hosting: the first load can take about a minute)
+
 > This is an independent student project. It is not made, endorsed or checked by Multimedia University. Always confirm important dates, fees and rules on the official pages.
 
 ![Home screen](docs/home.png)
